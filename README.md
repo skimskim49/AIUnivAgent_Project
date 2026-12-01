@@ -169,7 +169,7 @@ python project.py --case handoff
 
 ## 8. GitHub 저장소
 
-[(https://github.com/skimskim49/library_agent_project)](https://github.com/skimskim49/AIUnivAgent_Project)
+[(https://github.com/skimskim49/AIUnivAgent_Project)](https://github.com/skimskim49/AIUnivAgent_Project)
 
 
 
