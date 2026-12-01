@@ -161,11 +161,15 @@ python project.py --case handoff
 7. Streamlit 기반 사용자 인터페이스와 상담 기록 저장 기능을 구현하였다.
 8. Gemini API 및 도구 실행 로그를 통해 실제 실행 과정을 확인할 수 있도록 구성하였다.
 
-## 8. 제출 및 보안 안내
+## 8. 실행 시연 영상
 
-- GitHub 저장소에는 소스코드와 README를 포함한다.
-- `.env` 파일과 실제 API Key는 공개하지 않는다.
-- 가상 데이터와 테스트 결과를 활용하여 기능을 검증한다.
-- 논문 보고서에는 GitHub 저장소 링크를 기재한다.
-- 데모 영상에는 RAG, MCP, 감정에 따른 응대, 사용자 동의 기반 상담 이관이 동작하는 과정을 포함한다.
+본 프로젝트의 주요 기능 및 테스트 과정은 아래 YouTube 영상을 통해 확인할 수 있다.
+
+- 시연 영상: (https://youtu.be/FBB_pQaaSh0?si=TN0RAYe3KJ1FQ122)
+
+## 8. GitHub 저장소
+
+[(https://github.com/skimskim49/library_agent_project)](https://github.com/skimskim49/AIUnivAgent_Project)
+
+
 
