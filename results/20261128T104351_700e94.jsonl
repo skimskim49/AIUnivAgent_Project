@@ -1,0 +1,8 @@
+{"event": "start", "mode": "real_api", "run_id": "20261128T104351_700e94", "case": "handoff", "model": "gemini-3.8-flash", "student_id": "S1001", "category": "기타", "message": "제 상황이 예외에 해당하는 것 같은데 졸업 요건을 특별히 인정해 줄 수 있나요? 담당자와 상담하고 싶어요."}
+{"event": "mcp_connected", "tools": ["get_student_academic_info", "list_student_courses", "get_scholarship_status", "get_student_summary"], "consultation_tool": "create_consultation_request"}
+{"event": "analysis", "seconds": 4.271, "emotion": "중립", "uncertain": false, "emotion_evidence": "", "handoff": true, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다."}
+{"event": "node", "name": "handoff"}
+{"event": "paused", "pause_type": "consultation_consent", "prompt": {"kind": "consultation_consent", "question": "담당자 상담 요청을 모의 접수할까요?", "notice": "동의한 경우에만 모의 접수합니다. 실제 대학 담당자에게 전달되지는 않습니다.", "student_id_required": true}}
+{"event": "node", "name": "handoff"}
+{"event": "consultation", "student_id": "S1001", "accepted": true, "result": {"accepted": true, "request_id": "AC-0002", "student_id": "S1001", "reason": "제 상황이 예외에 해당하는 것 같은데 졸업 요건을 특별히 인정해 줄 수 있나요? 담당자와 상담하고 싶어요.", "status": "담당자 확인 대기(모의)", "notice": "모의 접수이며 실제 대학 담당자에게 전달되지 않음"}}
+{"event": "finish", "status": "consultation_submitted_mock", "reply": "상담 요청이 모의 접수되었습니다. 접수번호: AC-0002. 상태: 담당자 확인 대기(모의). 실제 대학 담당자에게 전달되지는 않았습니다.", "seconds": 8.466}

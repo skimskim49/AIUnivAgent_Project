@@ -1,0 +1,3 @@
+{"event": "start", "mode": "real_api", "run_id": "20261128T095734_763642", "case": "neutral", "model": "gemini-3.8-flash", "student_id": "S1001", "category": "졸업·학점", "message": "졸업까지 몇 학점 남았고 어떤 요건을 확인해야 해?"}
+{"event": "mcp_connected", "tools": ["get_student_academic_info", "list_student_courses", "get_scholarship_status", "get_student_summary"], "consultation_tool": "create_consultation_request"}
+{"event": "analysis", "seconds": 3.015, "emotion": "중립", "uncertain": false, "emotion_evidence": "", "handoff": false, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다."}

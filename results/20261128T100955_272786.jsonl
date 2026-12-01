@@ -1,0 +1,17 @@
+{"event": "start", "mode": "real_api", "run_id": "20261128T100955_272786", "case": "neutral", "model": "gemini-3.8-flash", "student_id": "S1001", "category": "졸업·학점", "message": "현재까지 이수한 학점이 몇 학점이야?"}
+{"event": "mcp_connected", "tools": ["get_student_academic_info", "list_student_courses", "get_scholarship_status", "get_student_summary"], "consultation_tool": "create_consultation_request"}
+{"event": "analysis", "seconds": 2.571, "emotion": "중립", "uncertain": false, "emotion_evidence": "", "handoff": false, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다."}
+{"event": "agent_start", "agent": "supervisor"}
+{"event": "tool_start", "call_id": "01a221a2-24d9-7033-9a9b-bc2411836b67", "name": "ask_system_agent", "arguments": "{'request': '학생 ID S1001의 현재까지 이수한 총 학점을 조회해주세요.', 'data_scope': 'academic'}"}
+{"event": "agent_start", "agent": "system_academic"}
+{"event": "tool_start", "call_id": "01a221a2-2c02-70f3-9ba8-b2474040d759", "name": "get_student_academic_info", "arguments": "{'student_id': 'S1001'}"}
+{"event": "tool_end", "call_id": "01a221a2-2c02-70f3-9ba8-b2474040d759", "seconds": 0.091, "result": "[{'type': 'text', 'text': '{\"student_id\":\"S1001\",\"student_name\":\"가상학생A\",\"major\":\"AISW\",\"year\":3,\"status\":\"재학\",\"earned_credits\":105,\"required_credits\":130,\"major_credits\":66,\"general_credits\":30,\"other_credits\":9,\"gpa\":3.45,\"remaining_credits\":25,\"data_notice\":\"수업 시연용 가상 데이터이며 실제 학사 정보가 아님\"}', 'id': 'lc_ed1a40bf-42e5-4bd6-a363-0a0e53c864cb'}]"}
+{"event": "agent_end", "agent": "system_academic", "seconds": 3.184}
+{"event": "tool_end", "call_id": "01a221a2-24d9-7033-9a9b-bc2411836b67", "seconds": 3.191, "result": "학생 ID S1001의 현재까지 이수한 총 학점은 **105학점**입니다."}
+{"event": "agent_end", "agent": "supervisor", "seconds": 7.127}
+{"event": "research", "seconds": 7.128, "facts": "[조회 결과 요약]\n\n- **시스템 조회 (academic)**\n  - 학생 ID: S1001\n  - 현재까지 이수한 총 학점: 105학점"}
+{"event": "writer_model", "seconds": 3.778}
+{"event": "write", "seconds": 3.78, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다.", "reply": "시스템 조회 결과, 학생(S1001)께서 현재까지 이수한 총 학점은 105학점입니다. 졸업에 필요한 추가 이수 학점이나 확인되지 않은 세부 요건은 해당 교육과정표를 확인하시거나 학교 담당 부서에 문의하시기 바랍니다. 최종 졸업 요건 충족 여부에 대한 판단 권한은 학교 담당 부서에 있습니다."}
+{"event": "paused", "draft": "시스템 조회 결과, 학생(S1001)께서 현재까지 이수한 총 학점은 105학점입니다. 졸업에 필요한 추가 이수 학점이나 확인되지 않은 세부 요건은 해당 교육과정표를 확인하시거나 학교 담당 부서에 문의하시기 바랍니다. 최종 졸업 요건 충족 여부에 대한 판단 권한은 학교 담당 부서에 있습니다.", "approval_target": "안내문만, 실제 발송 없음"}
+{"event": "approval", "decision": "approve"}
+{"event": "finish", "status": "approved_mock", "reply": "시스템 조회 결과, 학생(S1001)께서 현재까지 이수한 총 학점은 105학점입니다. 졸업에 필요한 추가 이수 학점이나 확인되지 않은 세부 요건은 해당 교육과정표를 확인하시거나 학교 담당 부서에 문의하시기 바랍니다. 최종 졸업 요건 충족 여부에 대한 판단 권한은 학교 담당 부서에 있습니다.", "seconds": 17.586}

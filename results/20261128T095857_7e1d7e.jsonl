@@ -1,0 +1,17 @@
+{"event": "start", "mode": "real_api", "run_id": "20261128T095857_7e1d7e", "case": "neutral", "model": "gemini-3.8-flash", "student_id": "S1001", "category": "졸업·학점", "message": "현재까지 이수한 학점이 몇 학점이야?"}
+{"event": "mcp_connected", "tools": ["get_student_academic_info", "list_student_courses", "get_scholarship_status", "get_student_summary"], "consultation_tool": "create_consultation_request"}
+{"event": "analysis", "seconds": 2.935, "emotion": "중립", "uncertain": false, "emotion_evidence": "", "handoff": false, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다."}
+{"event": "agent_start", "agent": "supervisor"}
+{"event": "tool_start", "call_id": "01a22198-1c0b-7cc0-96e0-d4d5682a134c", "name": "ask_system_agent", "arguments": "{'request': '학생 ID S1001의 현재까지 이수한 학점(총 이수 학점)을 조회해 주세요.'}"}
+{"event": "agent_start", "agent": "system"}
+{"event": "tool_start", "call_id": "01a22198-289e-7f23-ad0a-62a9a7c93390", "name": "get_student_academic_info", "arguments": "{'student_id': 'S1001'}"}
+{"event": "tool_end", "call_id": "01a22198-289e-7f23-ad0a-62a9a7c93390", "seconds": 0.102, "result": "[{'type': 'text', 'text': '{\"student_id\":\"S1001\",\"student_name\":\"가상학생A\",\"major\":\"AISW\",\"year\":3,\"status\":\"재학\",\"earned_credits\":105,\"required_credits\":130,\"major_credits\":66,\"general_credits\":30,\"other_credits\":9,\"gpa\":3.45,\"remaining_credits\":25,\"data_notice\":\"수업 시연용 가상 데이터이며 실제 학사 정보가 아님\"}', 'id': 'lc_91749768-d43e-4415-b207-80bf16a5efda'}]"}
+{"event": "agent_end", "agent": "system", "seconds": 5.956}
+{"event": "tool_end", "call_id": "01a22198-1c0b-7cc0-96e0-d4d5682a134c", "seconds": 5.958, "result": "학생 ID **S1001**의 학사 정보 조회 결과입니다.\n\n### [학사 정보]\n- **학생명**: 가상학생A\n- **총 이수 학점**: 105학점\n  - 전공 이수 학점: 66학점\n  - 교양 이수 학점: 30학점\n  - 기타 이수 학점: 9학점\n- **졸업 기준 학점**: 130학점 (잔여: 25학점)\n\n*(본 정보는 수업 시연용 가상 데이터입니다.)*"}
+{"event": "agent_end", "agent": "supervisor", "seconds": 10.918}
+{"event": "research", "seconds": 10.919, "facts": "### [조회 결과 요약]\n\n**1. 시스템 에이전트 조회 결과 (학생 ID: S1001)**\n- **학생명**: 가상학생A\n- **총 이수 학점**: 105학점\n  - 전공: 66학점\n  - 교양: 30학점\n  - 기타: 9학점\n- **졸업 기준 학점**: 130학점 (잔여: 25학점)\n\n**2. 정책 에이전트**\n- 단순 개인 이수 학점 조회 요청으로 규정 확인이 불필요하여 호출하지 않음."}
+{"event": "writer_model", "seconds": 2.653}
+{"event": "write", "seconds": 2.654, "style": "감정을 지어내지 말고 확인된 사실과 필요한 절차를 객관적으로 안내한다.", "reply": "현재까지 이수하신 학점은 **총 105학점**입니다.\n\n세부 이수 내역은 다음과 같습니다.\n- **전공**: 66학점\n- **교양**: 30학점\n- **기타**: 9학점\n\n참고로 졸업 기준 학점(130학점)까지 **25학점**이 남아 있습니다."}
+{"event": "paused", "draft": "현재까지 이수하신 학점은 **총 105학점**입니다.\n\n세부 이수 내역은 다음과 같습니다.\n- **전공**: 66학점\n- **교양**: 30학점\n- **기타**: 9학점\n\n참고로 졸업 기준 학점(130학점)까지 **25학점**이 남아 있습니다.", "approval_target": "안내문만, 실제 발송 없음"}
+{"event": "approval", "decision": "approve"}
+{"event": "finish", "status": "approved_mock", "reply": "현재까지 이수하신 학점은 **총 105학점**입니다.\n\n세부 이수 내역은 다음과 같습니다.\n- **전공**: 66학점\n- **교양**: 30학점\n- **기타**: 9학점\n\n참고로 졸업 기준 학점(130학점)까지 **25학점**이 남아 있습니다.", "seconds": 20.439}

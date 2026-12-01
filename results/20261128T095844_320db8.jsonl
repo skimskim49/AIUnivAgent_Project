@@ -1,0 +1,2 @@
+{"event": "start", "mode": "real_api", "run_id": "20261128T095844_320db8", "case": "neutral", "model": "gemini-3.8-flash", "student_id": "S1001", "category": "기타", "message": "학생 S1001의 졸업 요건과 현재 이수 학점을 확인해 주세요."}
+{"event": "mcp_connected", "tools": ["get_student_academic_info", "list_student_courses", "get_scholarship_status", "get_student_summary"], "consultation_tool": "create_consultation_request"}
